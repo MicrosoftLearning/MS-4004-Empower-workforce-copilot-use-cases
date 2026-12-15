@@ -11,7 +11,7 @@ lab:
 
 # Exercise 1, Task 1: Use Copilot in Excel to analyze new product line COGS
 ---
-The Finance team is finalizing Cost of Goods Sold (COGS) estimates for Fabrikam's new EcoSmart product line. As the team's lead financial analyst, you're tasked with verifying the latest COGS data provided by the Operations team and ensuring that leadership can easily review the most relevant numbers. Leadership wants to understand which product features or materials are driving higher production costs so they can evaluate where to optimize suppliers or production processes.
+The Finance team is finalizing Cost of Goods Sold (COGS) estimates for Fabrikam's new EcoSmart product line. As the team's lead financial analyst, you're tasked with verifying the COGS data provided by the Operations team and ensuring that leadership can easily review the most relevant numbers. Leadership wants to understand which product features or materials are driving higher production costs so they can evaluate where to optimize suppliers or production processes.
 
 To accomplish these goals, you plan to use Copilot in Excel to go beyond sorting and filtering. You want to analyze patterns in the COGS data, identify top cost drivers, and generate a summary of insights that can be shared with the Operations team.
 

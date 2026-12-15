@@ -9,7 +9,7 @@ lab:
 
 # Exercise 2, Task 2: Use Copilot in Viva Engage to draft a post about upcoming features
 ---
-The CIO wants to generate excitement about the new features you identified in the prior task. Because VanArsdel uses Viva Engage to announce company plans, updates, and any other employee-related initiatives, you decide to use Copilot in Viva Engage to create an announcement of the new feature rollout. You want the post to highlight the top three upcoming features. Its tone should be engaging and approachable, and it must avoid being overly technical. You also want the post to invite employees to share their feedback or attend a demo. 
+The CIO wants to generate excitement about the features you identified in the prior task. Because VanArsdel uses Viva Engage to announce company plans, updates, and any other employee-related initiatives, you decide to use Copilot in Viva Engage to create an announcement of the planned feature rollout. You want the post to highlight the top three upcoming features. Its tone should be engaging and approachable, and it must avoid being overly technical. You also want the post to invite employees to share their feedback or attend a demo.
 
 You then plan to post the announcement on a new community in Viva Engage. A community in Viva Engage is a dedicated space for people with shared interests, roles, or goals to connect, collaborate, and engage. It acts as a hub where members can share knowledge and updates, foster connection and belonging, collaborate on projects or topics, and access shared resources. 
 

@@ -85,7 +85,7 @@ Perform the following steps to complete this task:
         - **Message:** What are the top risks to meeting our Q4 revenue forecast?
 
     - **Title:** Customer sentiment trends
-        - **Message:** Summarize customer sentiment trends from the latest reports. (Note: This prompt is interesting, given the data in the knowledge sources. See what happens when you use this prompt.)
+        - **Message:** Summarize customer sentiment trends from the available reports. (Note: This prompt is interesting, given the data in the knowledge sources. See what happens when you use this prompt.)
 
     - **Title:** Budget vs. Sales
         - **Message:** Compare actual sales performance to the Q4 budget forecast.

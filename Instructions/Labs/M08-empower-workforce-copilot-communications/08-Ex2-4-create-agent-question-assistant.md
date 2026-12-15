@@ -113,7 +113,7 @@ Perform the following steps to complete this task:
         - **Message:** How do I nominate a teammate for the TR‑Pulse recognition spotlight, what criteria are used, and when are honorees announced?  
                 
     - **Title:** Highlights and updates
-        - **Message:** Where can I see the latest TR‑Pulse progress updates and metrics highlights for my org or project, and how often is this information refreshed?  
+        - **Message:** Where can I see TR‑Pulse progress updates and metrics highlights for my org or project, and how often is this information refreshed?
                 
     - **Title:** TR-Pulse Accessibility
         - **Message:** What accessibility options are available for TR‑Pulse content (live captions, translations, screen‑reader friendly docs, time‑zone friendly formats), and how can I request other accommodations?  

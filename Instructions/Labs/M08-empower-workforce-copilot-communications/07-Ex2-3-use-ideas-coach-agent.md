@@ -17,7 +17,7 @@ To support this work, you plan to use Copilot's Idea Coach agent to brainstorm c
 
 Perform the following steps to complete this task:
 
-1. On the **Microsoft Copilot** home page, in the navigation pane, select **Agents**. In the **Agent Store**, under the **Your agents** section, select **See more**. In the expanded list of **Your agents**, select **Idea Coach**.
+1. On the **Microsoft Copilot** home page, in the navigation pane, select **Agents**. In **Plugins**, under the **Your agents** section, select **See more**. In the expanded list of **Your agents**, select **Idea Coach**.
 
 2. In the **Idea Coach** agent, tell the agent that Trey Research is launching TR-Pulse, a new quarterly communication experience focused on transparency, leadership connection, and employee engagement. TR-Pulse enhances company communication by introducing virtual town halls, recognition spotlights, progress updates, and an always-available employee FAQ resource. Its goal is to reinforce a culture of openness where employees feel heard, informed, and valued—no matter their role or schedule. As Trey Research's Communication Manager, you would like Copilot to create four campaign ideas with sample messages tailored to Clinical staff (on-shift; limited time), R&D labs (compliance-minded; detail-oriented), Remote staff (home-based; asynchronous). Each campaign idea should include a key promise, tone, and compliance considerations.
 

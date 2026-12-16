@@ -82,7 +82,7 @@ Perform the following steps to complete this task:
 
 9. Review the results. You should now be on the final version that you're satisfied with. Select **Done** to confirm the changes. In the remaining steps, you plan to use Copilot's Writing Coach agent to polish the template's tone, clarity, grammar, and so on. Make note of the file name that appears above the menu bar, since you plan to use this file in the remaining steps in this task.
 
-10. Open **Microsoft Copilot** and in the navigation pane, select **Agents**. In **Plugins**, under the **Your agents** section, select **See more**. In the expanded list of **Your agents**, select **Writing Coach**.
+10. Open **Microsoft Copilot** and in the navigation pane, select **Agents** > **More agents & plugins**. In **Plugins**, under the **Added** section, select **Manage all**. In the expanded list of **Added**, select **Writing Coach**.
 
 11. In the **Writing Coach** agent, attach the **Dealer Support Template** file from your OneDrive, which you created using Word in the prior steps. Ask the Writing Coach agent to rewrite the attached file with a more concise, confident tone suitable for B2B communication.
 

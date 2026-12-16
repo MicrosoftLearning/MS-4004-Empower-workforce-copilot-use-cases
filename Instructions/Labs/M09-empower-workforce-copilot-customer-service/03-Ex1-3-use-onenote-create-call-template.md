@@ -19,7 +19,7 @@ To accomplish this goal, you plan to use Copilot in OneNote to generate a reusab
 
 3. In the new notebook, you should begin by adding a section titled **Call Templates**. This section can be used to keep all reusable templates for call documentation in one place, making them easy to find and expand later (for example, different templates for support, sales, or onboarding calls).
 
-4. Within the **Call Templates** section, you should add a new page. You don't need to select **+ Add page**, since an **Untitled Page** was already created for you by default when you added the **Call Templates** section. If you did select **+ Add page** by accident, you now have two untitled pages. In this case, right-click one of the untitled pages and select **Delete Page** from the dropdown menu. At the top of the page, OneNote displays a line followed by the current date and time. Select into the space that appears above the line. This field is the heading for the page. In this heading field, enter `Customer Service Call Summary Template`.
+4. Within the **Call Templates** section, you should add a new page. You don't need to select **+ Add page**, since an **Untitled Page** was already created for you by default when you added the **Call Templates** section. If you did select **+ Add page** by accident, you now have two untitled pages. In this case, select one of the untitled pages and select **Delete Page** from the dropdown menu. At the top of the page, OneNote displays a line followed by the current date and time. Select into the space that appears above the line. This field is the heading for the page. In this heading field, enter `Customer Service Call Summary Template`.
 
 5. On the ribbon at the top of the page, select **Copilot**.
 

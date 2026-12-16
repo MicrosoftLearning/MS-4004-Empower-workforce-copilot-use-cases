@@ -75,7 +75,7 @@ Perform the following steps to complete this task:
 
 22. The agent generates the presentation directly. When it finishes, it displays a confirmation message (for example, "I've created a clean, executive-ready presentation for you covering messaging, channels, partnerships, and risks") and provides a link to download the presentation file.
 
-23. Optionally, the agent might offer to refine the presentation further—for example, by adding visual frameworks (impact matrix, funnel, personas), tailoring it to a specific audience, or redesigning it with a stronger storytelling flow and speaker notes. If you want, ask the agent to apply any of these refinements.
+23. Optionally, the agent might offer to refine the presentation further—for example, by adding visual frameworks (impact matrix, funnel, and personas), tailoring it to a specific audience, or redesigning it with a stronger storytelling flow and speaker notes. If you want, ask the agent to apply any of these refinements.
 
 24. To review and edit the slides, select the presentation file link (you may need to select the number next to the link) to download the file, then open it in PowerPoint. You can then review the slides and make any necessary updates.
 

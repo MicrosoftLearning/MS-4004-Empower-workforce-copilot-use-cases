@@ -19,7 +19,7 @@ Excel provides two ways to use Copilot: standard Copilot prompts for asking ques
 
 - You should use **Allow editing** when you want Microsoft Copilot to work directly with the worksheet—such as cleaning data, adding formulas, restructuring tables, or making iterative, in-place changes. **Allow editing** is designed for hands-on data work, so it understands the structure of the sheet and can apply changes directly, rather than just describing what you could do.
 
-**Allow editing** is designed for hands on data work, so it understands the structure of the sheet and can apply changes directly, rather than just describing what you could do. In summary, use **chat style** Microsoft Copilot for thinking and generating ideas; use **Allow editing** for hands on editing inside the file. **Allow editing** proposes specific changes (formulas, columns, cleanup steps) and, once you confirm, it applies those changes directly to the worksheet rather than expecting the user to explicitly apply them through copy and paste.
+**Allow editing** is designed for hands on data work, so it understands the structure of the sheet and can apply changes directly, rather than just describing what you could do. In summary, use **chat style** Microsoft Copilot for thinking and generating ideas; use **Allow editing** for hands on editing inside the file. **Allow editing** proposes specific changes (formulas, columns, and cleanup steps) and, once you confirm, it applies those changes directly to the worksheet rather than expecting the user to explicitly apply them through copy and paste.
 
 This task uses the **Allow editing** functionality.
 

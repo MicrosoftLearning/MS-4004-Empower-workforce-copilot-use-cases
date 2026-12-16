@@ -9,9 +9,9 @@ lab:
 
 # Exercise 1, Task 4: Use Agent Builder to create a Regulatory Inquiry Assistant
 ---
-As the audit window opens, the regulatory inquiries begin to trickle in—first a routine clarification, then a request for supporting documentation, then a surprise follow‑up asking for a deeper explanation of data‑handling obligations. Boulder Innovation knows how quickly these routine checks can escalate into a flood.
+As the audit window opens, the regulatory inquiries begin to trickle in—first a routine clarification, then a request for supporting documentation, and then a surprise follow‑up asking for a deeper explanation of data‑handling obligations. Boulder Innovation knows how quickly these routine checks can escalate into a flood.
 
-To help the Legal Team stay ahead of the curve, you're tasked with creating a Agent Builder agent that can search the Web for authoritative regulatory sources on demand. Instead of spending hours digging for official guidance, the team gains a smart, dependable research assistant in their corner every time a new question associated with the state audit related to the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA) hits their inbox.
+To help the Legal Team stay ahead of the curve, you're tasked with creating an Agent Builder agent that can search the Web for authoritative regulatory sources on demand. Instead of spending hours digging for official guidance, the team gains a smart, dependable research assistant in their corner every time a new question associated with the state audit related to the California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA) hits their inbox.
 
 > [!NOTE]
 > In this exercise, you use the Agent Builder experience to create the Regulatory Inquiry Assistant agent. This simplified experience is designed for everyday business users and requires no programming skills. By contrast, software developers who build more complex, advanced agents typically use the full Agent Builderexperience.
@@ -80,7 +80,7 @@ Perform the following steps to complete this task:
     Six suggested prompts are displayed below that are related to popular regulatory topics. Review these prompts, select two or three that you like, and then add them to the agent.
 
     - **Title:** Consumer Rights Timelines
-        - **Message:** What response timelines and verification requirements apply to verified consumer requests under CCPA/CPRA (access, deletion, correction), and what exceptions could limit fulfillment?  
+        - **Message:** What response timelines and verification requirements apply to verified consumer requests under CCPA/CPRA (access, deletion, and correction), and what exceptions could limit fulfillment?  
                 
     - **Title:** Sharing vs. Selling Definitions & Impacts
         - **Message:** How does CPRA define and distinguish "sharing" from "selling" personal information, and what are the practical compliance impacts for opt‑out rights and cross‑context behavioral advertising?  
@@ -92,7 +92,7 @@ Perform the following steps to complete this task:
         - **Message:** Summarize current CPRA requirements for data retention, minimization, and purpose limitation in plain language suitable for Legal review. Provide a concise explanation of disclosure expectations, then list five operational steps a business should take to build or update a retention schedule. Prefer authoritative web sources (for example, California Privacy Protection Agency, statute pages) and include citations with direct links to the most recent guidance.  
                 
     - **Title:** Service Provider/Contractor Obligations
-        - **Message:** Outline the contractual obligations for service providers and contractors under CCPA/CPRA, describing required clauses (use restrictions, assistance with consumer requests, onward‑transfer controls, audits/assessments) and practical implications for vendor management. Present a brief table of "clause name → purpose" to aid template drafting and cite authoritative sources (.gov or official agency guidance) with links to the relevant statutory text.  
+        - **Message:** Outline the contractual obligations for service providers and contractors under CCPA/CPRA, describing required clauses (use restrictions, assistance with consumer requests, onward‑transfer controls, and audits/assessments) and practical implications for vendor management. Present a brief table of "clause name → purpose" to aid template drafting and cite authoritative sources (.gov or official agency guidance) with links to the relevant statutory text.  
                 
     - **Title:** Enforcement & Penalties Risk Brief
         - **Message:** Develop a concise risk brief that explains enforcement mechanisms and penalties under CCPA/CPRA, noting the roles of the California Privacy Protection Agency and the Attorney General. Include a risk matrix (low/medium/high) for three common noncompliance scenarios (failure to honor opt‑outs, inadequate consumer‑request handling, and insufficient disclosures) and add recommended corrective actions. Ground the brief in authoritative web sources and provide citations with direct links.  

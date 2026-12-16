@@ -19,7 +19,7 @@ Excel provides two ways to use Copilot: standard Copilot prompts for asking ques
 
 - Use **Edit with Copilot** when you want Copilot to work directly with the worksheet, such as cleaning data, adding formulas, restructuring tables, or making iterative, in-place changes.
 
-**Edit with Copilot** is designed for hands-on data work, so it understands the structure of the sheet and can apply changes directly, rather than only describing what you could do. In summary, use chat-style Copilot for thinking and generating ideas; use **Edit with Copilot** for hands-on editing inside the file. **Edit with Copilot** proposes specific changes (formulas, columns, cleanup steps) and, once you confirm, applies those changes directly to the worksheet rather than expecting you to apply them through copy and paste.
+**Edit with Copilot** is designed for hands-on data work, so it understands the structure of the sheet and can apply changes directly, rather than only describing what you could do. In summary, use chat-style Copilot for thinking and generating ideas; use **Edit with Copilot** for hands-on editing inside the file. **Edit with Copilot** proposes specific changes (formulas, columns, and cleanup steps) and, once you confirm, applies those changes directly to the worksheet rather than expecting you to apply them through copy and paste.
 
 This task uses the **Edit with Copilot** functionality.
 
@@ -70,7 +70,7 @@ Perform the following steps to complete this task:
 
     - **Profit Margin by Category**: Create a bar chart that highlights which product categories (Beverages, Snacks, Condiments, and so on) have the highest and lowest margins. It should help prioritize high-margin categories for Q4 focus.
 
-    - **Regional Performance Overview**: Generate a stacked column chart that displays revenue contribution by region (North America, Europe, Asia) across Q4 months. It reveals geographic strengths and weaknesses.
+    - **Regional Performance Overview**: Generate a stacked column chart that displays revenue contribution by region (North America, Europe, and Asia) across Q4 months. It reveals geographic strengths and weaknesses.
 
     - **Operational Cost Breakdown**: Create a pie chart that shows the proportion of Supply Chain, Marketing, and Labor costs within total expenses. It identifies drivers for optimization.
 

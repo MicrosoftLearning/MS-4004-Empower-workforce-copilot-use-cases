@@ -50,7 +50,7 @@ Perform the following steps to complete this task:
 
 14. After reading through the email one last time, you aren't sure about the message's tone. Drag your cursor over the entire email so that it's all highlighted, and then select the **Open Copilot** icon.
 
-15. In the Copilot menu, scroll down, select **Change Tone** and then select the tone that you want from the menu that's displayed.
+15. In the Copilot menu, scroll down, select **Change Tone**, and then select the tone that you want from the menu that's displayed.
 
 16. Review the results of the modified email that appears in the draft window. You still aren't satisfied with the way the email sounds, so try a different tone.
 

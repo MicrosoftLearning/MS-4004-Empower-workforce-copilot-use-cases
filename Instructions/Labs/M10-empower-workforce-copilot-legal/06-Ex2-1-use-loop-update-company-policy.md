@@ -87,7 +87,7 @@ Perform the following steps to use Copilot in Loop to co-draft and revise policy
 17. That concludes the updates to the **Departmental Input & Review** page. Now select the **Task Tracker & Assignments** page in the worksheet menu. For this page, you want Copilot to create a table that contains a list of potential actionable items for each department. Enter the following prompt in the Copilot pane:  
     
     ```prompt
-    Lamna Healthcare Company is expanding its Device Handling and Remote Clinical Access Policy to clarify department‑specific responsibilities for secure remote work. Use only best practices from healthcare compliance and remote‑work security (for example, HIPAA‑aligned operational controls, clinical data handling safeguards, role‑based access governance, security awareness training) to define actions for each department.
+    Lamna Healthcare Company is expanding its Device Handling and Remote Clinical Access Policy to clarify department‑specific responsibilities for secure remote work. Use only best practices from healthcare compliance and remote‑work security (for example, HIPAA‑aligned operational controls, clinical data handling safeguards, role‑based access governance, and security awareness training) to define actions for each department.
     
     Create three tables—Legal, IT, and Human Resources—that list realistic, best‑practice actions aligned to these policy updates. For each table, include the following columns:
     - **Action name. Define the name of the action, such as policy review, access governance, device audits, incident escalation, employee training, and policy communication.

@@ -20,7 +20,7 @@ Perform the following steps to complete this task:
 
 1. In your web browser, go to the **Microsoft Copilot** home page, select the **App Launcher** (grid icon) in the top-left-corner, and then select **More Apps**. From the list of apps, select **Loop**.
 
-2. In **Loop for the web**, select **+ Create new**, then select **New workspace** and create a new workspace titled **Contoso Manager Development Plans**. Select the **Create** button.
+2. In **Loop for the web**, select **+ Create new**, then select **New workspace**, and create a new workspace titled **Contoso Manager Development Plans**. Select the **Create** button.
 
 3. While the Manager Performance PDF file contains insights on 15 Contoso managers that you analyzed in earlier tasks, this training doesn't have enough time to summarize the findings for all 15 of them. To give you an appreciation for how this exercise would work in a real-world scenario without being overly time-consuming, this task only focuses on two of the managers, Jacob Hancock and Kerry Allen.  
     

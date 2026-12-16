@@ -31,7 +31,7 @@ To accomplish this goal, you plan to use Copilot in OneNote to generate a reusab
 
 9. Copy the revised template and paste it into the OneNote page, replacing the existing template.
 
-10. Upon reviewing the template, you noticed that your original prompt was missing some key data. To address this shortcoming, ask Copilot to update the template to include fields for: Client Name, Date, Contact Method, Summary of Issue, Resolution, Follow-Up Needed.
+10. Upon reviewing the template, you noticed that your original prompt was missing some key data. To address this shortcoming, ask Copilot to update the template to include fields for: Client Name, Date, Contact Method, Summary of Issue, Resolution, and Follow-Up Needed.
 
 11. Review the generated response. During our testing, Copilot didn't return the entire template that included the newly requested fields. Instead, it just displayed a section with this new information. If your response was similar, copy and paste this new section at the end of the template in the Notebook page. However, if Copilot returned the entire template along with this new section, then delete the existing template on the OneNote page and then copy and paste in the revised template.
 

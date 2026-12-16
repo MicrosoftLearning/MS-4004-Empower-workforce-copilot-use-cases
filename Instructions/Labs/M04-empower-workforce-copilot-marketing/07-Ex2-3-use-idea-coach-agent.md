@@ -19,7 +19,7 @@ Perform the following steps to complete this task:
 
 3. Review the campaign ideas and then select one that appeals to you. You will use this campaign idea through the rest of this task and in the next one.
 
-4. Once you select a campaign idea, ask the Idea Coach agent to expand on this campaign idea with suggestions for key messages, taglines, and promotional activities (for example, influencer collaborations, social media themes, in-store experiences).
+4. Once you select a campaign idea, ask the Idea Coach agent to expand on this campaign idea with suggestions for key messages, taglines, and promotional activities (for example, influencer collaborations, social media themes, and in-store experiences).
 
 5. Your ultimate goal is to create a Word document that contains not only this response but also various other ideas that you will ask Idea Coach to generate about your selected campaign in the upcoming steps. Although creating documents is outside the role of Idea Coach, you can edit its responses in **Pages** and then save them as a Word document or PDF.
     

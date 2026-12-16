@@ -47,7 +47,7 @@ Perform the following steps to complete this task:
 
 2. In your web browser, go to the **Microsoft Copilot** home page and select the **App Launcher** (grid icon), select **More Apps**, and then select **Teams** from the list of available apps.
 
-3. In **Teams for the web**, select **Copilot** in the left navigation pane. Doing so opens the Copilot Chat experience inside Teams.
+3. In **Teams for the web**, select **Copilot** in the navigation pane, and then select **Home**.
 
 4. In a real-world scenario, you would now ask Copilot in Teams to analyze email and chat messages regarding a specific topic. Since we don't have a lab tenant with demo data, we're going to simulate the email and chat messages through the four files that you downloaded earlier. So in the Copilot prompt field, attach the four files that you downloaded at the start of this task. Then ask Copilot to analyze the attached files and summarize the key issues, themes, trends, and concerns raised by Trey Research.
 

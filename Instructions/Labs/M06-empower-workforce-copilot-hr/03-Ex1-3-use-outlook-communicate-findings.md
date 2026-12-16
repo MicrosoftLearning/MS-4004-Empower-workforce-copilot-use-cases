@@ -23,7 +23,7 @@ Perform the following steps to complete this task:
 
 5. Review the results. Because the email is being sent to the HR Director, you want to tighten it up a bit. Ask Copilot to make the message concise and actionable.
 
-6. Review the updated email. Notice how Copilot generated a new version of the email, which is draft 2 (2 of 2). You can select the back arrow to go to draft 1 of 2, which was the original version of the email that Copilot generated. Since you prefer to keep working with the latest draft, select the forward arrow to return to draft 2 of 2.
+6. Review the updated email. Notice how Copilot generated a new version of the email, which is draft 2 (2 of 2). You can select the back arrow to go to draft 1 of 2, which was the original version of the email that Copilot generated. Since you prefer to keep working with the revised draft, select the forward arrow to return to draft 2 of 2.
 
    > [!NOTE]
    > For each request that you make, Copilot generates a new draft of the email. You can optionally navigate to a prior draft and keep it, or you can ask Copilot to modify that draft (rather than the last draft). By default, you typically make each new request while viewing the last draft.
@@ -50,7 +50,7 @@ Perform the following steps to complete this task:
 
 14. After reading through the email one last time, you aren't sure about the message's tone. Drag your cursor over the entire email so that it's all highlighted, and then select the **Open Copilot** icon.
 
-15. In the Copilot menu, scroll down, select **Change Tone** and then select the tone that you want from the menu that's displayed.
+15. In the Copilot menu, scroll down, select **Change Tone**, and then select the tone that you want from the menu that's displayed.
 
 16. Review the results of the modified email that appears in the draft window. You still aren't satisfied with the way the email sounds, so try a different tone.
 

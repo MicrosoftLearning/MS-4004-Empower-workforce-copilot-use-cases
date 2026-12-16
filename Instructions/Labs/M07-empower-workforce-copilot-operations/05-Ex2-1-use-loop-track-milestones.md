@@ -14,7 +14,7 @@ As the Operations Lead for Contoso's regional distribution center expansion, you
 With so many moving parts and stakeholders (construction crews, logistics, safety, IT, and leadership), it's critical to have a clear, visual way to track progress and assign responsibilities. Microsoft Loop, enhanced by Copilot, is your central hub for organizing and monitoring every milestone. Within your Loop workspace for your project plan, you plan to create the following pages:
 
 - 1-Milestones and Timeline
-- 2-RAID Log (Risks, Assumptions, Issues, Dependencies)
+- 2-RAID Log (Risks, Assumptions, Issues, and Dependencies)
 - 3-RACI Matrix (Roles and Responsibilities)
 - 4-Decision Log and Change Log
 
@@ -53,7 +53,7 @@ Perform the following steps to complete this task:
 
 12. Next, add a third page under your **Distribution Center Expansion – Project Plan** workspace. Change the title of the page from **Untitled** to **3-RACI Matrix (Roles and Responsibilities)**.
 
-13. Open the Copilot pane. To help the Operations team assign task owners and clarify communication flows, ask Copilot to build a RACI matrix for the following milestones: site prep, foundation, framing, electrical, sprinkler testing, dock upgrades, inspection, equipment install, and go-live readiness. To do so, create a Loop table with rows = milestones and columns = roles (Operations Lead, Construction Lead, Safety Manager, Logistics Coordinator, Finance, IT, Vendor PM) and values = R/A/C/I.
+13. Open the Copilot pane. To help the Operations team assign task owners and clarify communication flows, ask Copilot to build a RACI matrix for the following milestones: site prep, foundation, framing, electrical, sprinkler testing, dock upgrades, inspection, equipment install, and go-live readiness. To do so, create a Loop table with rows = milestones and columns = roles (Operations Lead, Construction Lead, Safety Manager, Logistics Coordinator, Finance, IT, and Vendor PM) and values = R/A/C/I.
 
 14. Review the table results. If everything looks fine, copy and paste the table into the **3-RACI Matrix** page and delete any extraneous text.
 
@@ -63,7 +63,7 @@ Perform the following steps to complete this task:
 
 17. Review the table results. If everything looks fine, copy and paste the Decision Log table into the **4-Decision Log and Change Log** page and delete any extraneous text.
 
-18. Next, ask Copilot to create a Change Log table for tracking potential shifts in inspection dates, routing, and go-live readiness. The table should include the following columns: Change Request, Category (Schedule/Scope/Cost/Quality), Description, Impact Summary, Approval Needed, Status, Owner, Effective Date.
+18. Next, ask Copilot to create a Change Log table for tracking potential shifts in inspection dates, routing, and go-live readiness. The table should include the following columns: Change Request, Category (Schedule/Scope/Cost/Quality), Description, Impact Summary, Approval Needed, Status, Owner, and Effective Date.
 
 19. Review the table results. If everything looks fine, copy and paste the Change Log table into the **4-Decision Log and Change Log** page and delete any extraneous text.
 

@@ -14,7 +14,7 @@
 
 - These files on GitHub are designed to be used in the course labs, which use the hosted lab environment.
 
-- It is recommended that for every delivery, trainers check GitHub for any changes that may have been made to support the latest Microsoft cloud services and get the latest files for their delivery.
+- It is recommended that for every delivery, trainers check GitHub for updates to the course materials that reflect changes in Microsoft cloud services and download the files for their delivery.
 
 ## What about changes to the student handbook?
 
@@ -24,4 +24,4 @@
 
 - Any MCT (Microsoft Certified Trainer) can submit a pull request to the code or content in the GitHub repro. Microsoft and the course author will then triage and include content and lab code changes as needed.
 
-- You can submit bugs, changes, improvement, and ideas. Find a new Azure or Microsoft 365 feature before we have? Submit a new demo!
+- You can submit bugs, changes, improvement, and ideas. Have an Azure or Microsoft 365 feature demo to share? Submit it!

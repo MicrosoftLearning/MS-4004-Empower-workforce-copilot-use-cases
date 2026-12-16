@@ -48,7 +48,7 @@ Perform the following steps to complete this task:
     - School name
     - City ranking
     - School ranking
-    - Key highlights (affordability, amenities, academic strengths)
+    - Key highlights (affordability, amenities, and academic strengths)
 
 
 8. Review the results. As this task showed, Researcher can take even a short prompt and deliver a thorough, structured analysis using up-to-date web data. You can use this same capability to explore, compare, and evaluate almost any topic where research, comparison, or decision support is needed.

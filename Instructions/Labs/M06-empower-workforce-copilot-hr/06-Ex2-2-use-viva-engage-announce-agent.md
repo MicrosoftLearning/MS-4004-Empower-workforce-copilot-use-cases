@@ -54,7 +54,7 @@ Perform the following steps to complete this task:
 7. Review the generated announcement. In the next steps, you edit the announcement before posting it.
 
    > [!TIP]
-   > In Viva Engage, Copilot is strongest before and during composition (drafting, rewriting, tone/length coaching, conversation starters, and so on) and around the post (suggesting where/what to post, summarizing context, prompting engagement). After an announcement is published, Copilot can't directly edit the live post that's in place. Instead, you must make changes by manually editing the post content yourself. Copilot can still help by suggesting improved wording or generating assets you then paste or insert.
+   > In Viva Engage, Copilot is strongest before and during composition (drafting, rewriting, tone/length coaching, conversation starters, and so on) and around the post (suggesting where/what to post, summarizing context, and prompting engagement). After an announcement is published, Copilot can't directly edit the live post that's in place. Instead, you must make changes by manually editing the post content yourself. Copilot can still help by suggesting improved wording or generating assets you then paste or insert.
 
 8. In the Copilot pane, review the opening sentences of the announcement. Copilot often starts with something generic like "We're excited to announce…". While that type of opening is fine, Viva Engage is most effective when posts open with a clear, human explanation of why something matters to employees. Ask Copilot to reword the first 1–2 sentences to address employees directly, emphasize why this agent matters to them, and set a conversational tone. Shift the message from a corporate announcement to a personal invitation.
 

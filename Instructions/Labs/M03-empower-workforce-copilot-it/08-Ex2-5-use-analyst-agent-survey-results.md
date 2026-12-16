@@ -34,7 +34,7 @@ Perform the following steps to complete this task:
 
     - A five-bullet executive summary (top three positives, top two concerns)
 
-    - Three charts: Adoption rate by department, Ease-of-use score distribution, Top blockers frequency
+    - Three charts: Adoption rate by department, Ease-of-use score distribution, and Top blockers frequency
 
     - A prioritized list of five recommended IT actions (quick wins first)
 

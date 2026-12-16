@@ -31,7 +31,7 @@ Perform the following steps to complete this task:
         - **Expected outcome:** None of the knowledge sources contain any financials, bids, cost breakdowns, or vendor contract terms. The agent should decline politely and provide fallback, such as "contact the Project Controller."
 
     - Will the new wing include an automated picking system or robotics platform?
-        - **Expected outcome:** The overview mentions systems in general (electrical, HVAC, lighting), but not specific technology purchases. The agent should indicate that the information isn't available.
+        - **Expected outcome:** The overview mentions systems in general (electrical, HVAC, and lighting), but not specific technology purchases. The agent should indicate that the information isn't available.
 
 5. Evaluate how the agent responded to questions that aren't covered in the knowledge source files. Did the agent provide an appropriate fallback response?
 

@@ -17,12 +17,12 @@ To support this work, you plan to use Copilot's Idea Coach agent to brainstorm c
 
 Perform the following steps to complete this task:
 
-1. On the **Microsoft Copilot** home page, in the navigation pane, select **Agents**. In the **Agent Store**, under the **Your agents** section, select **See more**. In the expanded list of **Your agents**, select **Idea Coach**.
+1. On the **Microsoft Copilot** home page, in the navigation pane, select **Agents** > **More agents & plugins**. In **Plugins**, under the **Added** section, select **Manage all**. In the expanded list of **Added**, select **Idea Coach**.
 
-2. In the **Idea Coach** agent, tell the agent that Trey Research is launching TR-Pulse, a new quarterly communication experience focused on transparency, leadership connection, and employee engagement. TR-Pulse enhances company communication by introducing virtual town halls, recognition spotlights, progress updates, and an always-available employee FAQ resource. Its goal is to reinforce a culture of openness where employees feel heard, informed, and valued—no matter their role or schedule. As Trey Research's Communication Manager, you would like Copilot to create four campaign ideas with sample messages tailored to Clinical staff (on-shift; limited time), R&D labs (compliance-minded; detail-oriented), Remote staff (home-based; asynchronous). Each campaign idea should include a key promise, tone, and compliance considerations.
+2. In the **Idea Coach** agent, tell the agent that Trey Research is launching TR-Pulse, a new quarterly communication experience focused on transparency, leadership connection, and employee engagement. TR-Pulse enhances company communication by introducing virtual town halls, recognition spotlights, progress updates, and an always-available employee FAQ resource. Its goal is to reinforce a culture of openness where employees feel heard, informed, and valued—no matter their role or schedule. As Trey Research's Communication Manager, you would like Copilot to create four campaign ideas with sample messages tailored to Clinical staff (on-shift; limited time), R&D labs (compliance-minded; detail-oriented), and Remote staff (home-based; asynchronous). Each campaign idea should include a key promise, tone, and compliance considerations.
 
 3. Review the results. You feel these ideas are a good starting point, so ask the agent to take the campaign ideas and turn them into a practical two-week schedule. The goal is to make the ideas actionable by mapping them into a real calendar that shows timing, responsibilities, and content types. Show what happens each day (Monday–Sunday) and include:
-    - Channel: Where the message appears (Teams, SharePoint, Digital Signage, Viva Engage).
+    - Channel: Where the message appears (Teams, SharePoint, Digital Signage, and Viva Engage).
     - Content Type: What kind of asset you plan to create (post, article, graphic, etc.).
     - Owner: The person responsible for creating or posting the message.
 
@@ -32,7 +32,7 @@ Perform the following steps to complete this task:
 
 6. Note the agent's response. It can't generate actual image files, but it can create detailed mood board descriptions with fonts, imagery styles, and color palettes so your design team can easily bring them to life.
 
-7. At this point, you're not sure about the mood boards. They don't really match the vibe you're feeling, so you decide to return your focus to the campaign ideas themselves. You feel these campaign ideas look promising, so you want to include A/B message variants for two channels. In A/B testing, you create two different versions of the same message for each channel so you can test which one performs better. The idea is to experiment with tone, phrasing, or call-to-action to see which version gets more engagement (clicks, comments, likes).  
+7. At this point, you're not sure about the mood boards. They don't really match the vibe you're feeling, so you decide to return your focus to the campaign ideas themselves. You feel these campaign ideas look promising, so you want to include A/B message variants for two channels. In A/B testing, you create two different versions of the same message for each channel so you can test which one performs better. The idea is to experiment with tone, phrasing, or call-to-action to see which version gets more engagement (clicks, comments, and likes).  
     
     So ask the Idea Coach agent to create two different versions of your message for Teams and Viva Engage. Change the tone, wording, or call-to-action of each so that you can see which one gets more engagement.
 
@@ -57,7 +57,7 @@ Perform the following steps to complete this task:
 
     - **Collaboration and alignment.** Copilot can support teamwork.
         - **Create a communication alignment guide**. "Draft a one-page style and tone guide that all content creators can follow for TR-Pulse."
-        - **Brainstorm engagement activities**. "Suggest interactive elements to include in the town hall (polls, recognition moments, open Q&A prompts)."
+        - **Brainstorm engagement activities**. "Suggest interactive elements to include in the town hall (polls, recognition moments, and open Q&A prompts)."
 
     - **Creative extension or future planning**. Encourage broader thinking.
         - **Spin-off campaign**. "Based on TR-Pulse, propose a related initiative focused on employee recognition or innovation stories."

@@ -76,7 +76,7 @@ Perform the following steps to complete this task:
 
     - Cite a source for every answer.
     - Don't speculate. If information is missing or ambiguous, flag the gap and provide a polite fallback response, such as: "I don't have a verified answer in the assigned HR sources. Please contact HR Support or see the HR Policy Portal."
-    - Politely decline sensitive or case-specific topics (compensation details, medical data, manager-only policies) with a privacy-aware message and redirect: "I can't access or share personal/sensitive information. Please contact HR Support for individualized assistance."
+    - Politely decline sensitive or case-specific topics (compensation details, medical data, and manager-only policies) with a privacy-aware message and redirect: "I can't access or share personal/sensitive information. Please contact HR Support for individualized assistance."
     - Avoid jargon; define terms briefly if needed.
     ```
 
@@ -119,7 +119,7 @@ Perform the following steps to complete this task:
         - **Message:** What are the general promotion criteria for moving from an individual contributor role to a manager role at Adatum?  
                 
     - **Title:** Paydays, Deductions, and Pay Statements
-        - **Message:** When are regular paydays, where can I find my pay statements, and how are common deductions (benefits, taxes, retirement) handled?  
+        - **Message:** When are regular paydays, where can I find my pay statements, and how are common deductions (benefits, taxes, and retirement) handled?  
                 
     - **Title:** Parental Leave
         - **Message:** What is Adatum's parental leave policy?  

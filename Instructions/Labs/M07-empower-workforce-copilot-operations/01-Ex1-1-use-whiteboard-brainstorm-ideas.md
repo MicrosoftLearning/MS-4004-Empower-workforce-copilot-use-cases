@@ -55,7 +55,7 @@ Perform the following steps to complete this task:
 
 9. Notice how Copilot attaches the suggested ideas to your whiteboard in the form of yellow sticky notes. As with a real-world brainstorming session involving actual sticky notes, you can edit a particular note, delete it, lock it from future removal, and so on. In Microsoft Whiteboard, these activities are supported through standard whiteboarding functionality. 
     
-    If you haven't used Whiteboard before, try selecting (double-click) a specific note, and then in the menu bar that appears above it, you can select the **Edit text** (pencil) icon or any of the other options. Selecting the ellipsis **(...)** at the end of the menu bar displays a menu of more options, such as Delete, Copy, or Duplicate the note. Again, the idea behind Microsoft Whiteboard is to mimic real-world sticky-note exercises. Feel free to edit any note as you wish.
+    If you haven't used Whiteboard before, try selecting a specific note, and then in the menu bar that appears above it, you can select the **Edit text** (pencil) icon or any of the other options. Selecting the ellipsis **(...)** at the end of the menu bar displays a menu of more options, such as Delete, Copy, or Duplicate the note. Again, the idea behind Microsoft Whiteboard is to mimic real-world sticky-note exercises. Feel free to edit any note as you wish.
 
 10. In looking at the suggested ideas, you feel they don't cover risk mitigation adequately. Select the **Copilot** icon at the bottom of the page and then select **Suggest** from the menu.
 

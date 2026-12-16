@@ -30,7 +30,7 @@ Perform the following steps to complete this task:
     
 3. Review the agent's request and enter `go ahead` in the prompt to initiate the research.
 
-4. While Researcher is working away, let's conduct a little experiment to see how Researcher's research and analysis compare to that of Copilot Chat. Open a new tab in your browser, go to the **Microsoft Copilot** home page, and in the Copilot Chat window, turn off the **Work IQ** option and enter the exact same prompt that you entered for the Researcher agent.
+4. While Researcher is working away, let's conduct a little experiment to see how Researcher's research and analysis compare to that of Copilot Chat. Open a new tab in your browser, go to **Home** in **Microsoft Copilot**, turn off the **Work IQ** option, and enter the exact same prompt that you entered for the Researcher agent.
 
 5. While Researcher is still working, review the results provided by Copilot Chat. Within seconds, it should return a summarized response for each of the six trends, with a minimal number of bullet points per trend.
 

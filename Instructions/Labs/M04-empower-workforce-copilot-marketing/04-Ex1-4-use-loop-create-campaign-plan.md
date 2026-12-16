@@ -42,7 +42,7 @@ Perform the following steps to complete this task:
 
 4. At the top of the page, select the **Copilot** icon to open the **Copilot** pane for this page.
 
-5. Ask Copilot to review the attached **Market Insights Report – Smart Workspaces.docx** file and identify the primary goals for this campaign (for example, awareness, engagement, lead generation). Translate these goals into SMART objectives (Specific, Measurable, Achievable, Relevant, Time-bound). For example, "Increase LinkedIn engagement by 30% in 90 days." Select the **+** icon in the prompt field and attach the **Smart Workspace Market Insights.docx** file.
+5. Ask Copilot to review the attached **Market Insights Report – Smart Workspaces.docx** file and identify the primary goals for this campaign (for example, awareness, engagement, and lead generation). Translate these goals into SMART objectives (Specific, Measurable, Achievable, Relevant, and Time-bound). For example, "Increase LinkedIn engagement by 30% in 90 days." Select the **+** icon in the prompt field and attach the **Smart Workspace Market Insights.docx** file.
 
 6. Review the results and then select the **Copy** icon that appears below the content. Paste the copied results into your **Loop** page. Delete any extraneous text that was copied and pasted along with the results (see the start and end of the content).
 
@@ -50,7 +50,7 @@ Perform the following steps to complete this task:
 
     - **Target audience and segmentation**. Use insights from the report to define key personas (for example, Facilities Managers, HR Directors, Gen Z professionals, and so on). Then segment by industry, company size, and decision-making role.
 
-    - **Messaging pillars**. Develop 3–4 core messages based on cultural shifts and audience pain points, such as "Smart, Sustainable, Human-Centric Workspaces." Include value propositions and proof points (AI personalization, eco-friendly design, well-being integration).
+    - **Messaging pillars**. Develop 3–4 core messages based on cultural shifts and audience pain points, such as "Smart, Sustainable, Human-Centric Workspaces." Include value propositions and proof points (AI personalization, eco-friendly design, and well-being integration).
 
     - **Channels and content formats**. Map channels to audience behaviors. For example, "LinkedIn: Thought leadership & ROI education," "TikTok/Instagram: Influencer-led short-form demos," and "YouTube: Deep-dive product explainers." Define content types, such as video reels, carousel posts, blog articles, and email nurture sequences.
 

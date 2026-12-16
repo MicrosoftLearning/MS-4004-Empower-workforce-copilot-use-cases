@@ -30,9 +30,9 @@ Perform the following steps to complete this task:
 
 1. In your web browser, sign in to the **Microsoft Copilot** home page [Microsoft Copilot](https://copilot.cloud.microsoft/) at `https://copilot.cloud.microsoft/`, select the **App Launcher** (grid icon) in the top left corner of the page, and then select **More Apps**. In the **All apps→** window, locate and select **Teams**.
 
-2. In **Teams for the web**, select **Copilot** in the navigation pane that appears on the left side of the window. Doing so opens the **Copilot Chat** window within Teams.
+2. In **Teams for the web**, select **Copilot** in the navigation pane, and then select **Home**.
 
-3. In the Copilot Chat window, enter the following prompt: 
+3. On **Home**, enter the following prompt in the Copilot Chat prompt box:
 
    ```prompt
    Summarize all my emails, meetings, and chats over the past 30 days related to {topic of your choice}.

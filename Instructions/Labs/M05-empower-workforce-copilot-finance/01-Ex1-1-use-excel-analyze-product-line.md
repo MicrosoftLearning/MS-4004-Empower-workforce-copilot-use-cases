@@ -11,7 +11,7 @@ lab:
 
 # Exercise 1, Task 1: Use Copilot in Excel to analyze new product line COGS
 ---
-The Finance team is finalizing Cost of Goods Sold (COGS) estimates for Fabrikam's new EcoSmart product line. As the team's lead financial analyst, you're tasked with verifying the latest COGS data provided by the Operations team and ensuring that leadership can easily review the most relevant numbers. Leadership wants to understand which product features or materials are driving higher production costs so they can evaluate where to optimize suppliers or production processes.
+The Finance team is finalizing Cost of Goods Sold (COGS) estimates for Fabrikam's new EcoSmart product line. As the team's lead financial analyst, you're tasked with verifying the COGS data provided by the Operations team and ensuring that leadership can easily review the most relevant numbers. Leadership wants to understand which product features or materials are driving higher production costs so they can evaluate where to optimize suppliers or production processes.
 
 To accomplish these goals, you plan to use Copilot in Excel to go beyond sorting and filtering. You want to analyze patterns in the COGS data, identify top cost drivers, and generate a summary of insights that can be shared with the Operations team.
 
@@ -25,7 +25,7 @@ Excel provides two ways to use Copilot: standard Copilot prompts for asking ques
 
 - You should use **Allow editing** when you want Copilot to work directly with the worksheet—such as cleaning data, adding formulas, restructuring tables, or making iterative, in‑place changes. **Allow editing** is designed for hands‑on data work, so it understands the structure of the sheet and can apply changes directly, rather than just describing what you could do.
 
-In summary, use chat‑style Copilot for thinking and generating ideas; use **Allow editing** for hands‑on editing inside the file. **Allow editing** proposes specific changes (formulas, columns, cleanup steps) and, once you confirm, it applies those changes directly to the worksheet rather than expecting the user to explicitly apply them through copy and paste.  
+In summary, use chat‑style Copilot for thinking and generating ideas; use **Allow editing** for hands‑on editing inside the file. **Allow editing** proposes specific changes (formulas, columns, and cleanup steps) and, once you confirm, it applies those changes directly to the worksheet rather than expecting the user to explicitly apply them through copy and paste.  
 
 This task uses the **Allow editing** functionality.
 

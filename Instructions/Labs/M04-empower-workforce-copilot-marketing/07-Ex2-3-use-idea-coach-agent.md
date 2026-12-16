@@ -13,13 +13,13 @@ Now that you have finished analyzing the market data and reviewing the performan
 
 Perform the following steps to complete this task:
 
-1. Open **Microsoft Copilot**, and in the navigation pane, select **Agents**. In the **Agent Store**, under the **Your agents** section, select **See more**. In the expanded list of **Your agents**, select **Idea Coach**.
+1. Open **Microsoft Copilot**, and in the navigation pane, select **Agents** > **More agents & plugins**. In **Plugins**, under the **Added** section, select **Manage all**. In the expanded list of **Added**, select **Idea Coach**.
 
 2. In the **Idea Coach** prompt box, attach the **Mystic Spice Premium Chai Tea product description.docx** file that you downloaded in Task 1 and stored in OneDrive. Then, ask the Idea Coach agent to review the attached product description file and generate 3–5 marketing campaign ideas that align with the warm, comforting identity of Mystic Spice Premium Chai Tea.
 
 3. Review the campaign ideas and then select one that appeals to you. You will use this campaign idea through the rest of this task and in the next one.
 
-4. Once you select a campaign idea, ask the Idea Coach agent to expand on this campaign idea with suggestions for key messages, taglines, and promotional activities (for example, influencer collaborations, social media themes, in-store experiences).
+4. Once you select a campaign idea, ask the Idea Coach agent to expand on this campaign idea with suggestions for key messages, taglines, and promotional activities (for example, influencer collaborations, social media themes, and in-store experiences).
 
 5. Your ultimate goal is to create a Word document that contains not only this response but also various other ideas that you will ask Idea Coach to generate about your selected campaign in the upcoming steps. Although creating documents is outside the role of Idea Coach, you can edit its responses in **Pages** and then save them as a Word document or PDF.
     

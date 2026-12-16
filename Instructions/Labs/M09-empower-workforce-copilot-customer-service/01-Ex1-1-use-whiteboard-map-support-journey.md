@@ -42,7 +42,7 @@ Perform the following steps to complete this task:
 
 8. When you select the **Insert (18)** button, Copilot attaches the suggested ideas to your whiteboard in the form of yellow sticky notes. As with a real-world brainstorming session involving actual sticky notes, you can edit a particular note, delete it, lock it from future removal, and so on. In Microsoft Whiteboard, these activities are supported through standard whiteboarding functionality. 
     
-    If you aren't familiar with Whiteboard, try selecting (double-clicking) a specific note, and then in the menu bar that appears above it, select the **Edit text** (pencil) icon or any of the other options. Selecting the **ellipsis** icon at the end of the menu bar displays a menu of more options, such as deleting the note. The idea behind Microsoft Whiteboard is to mimic real-world sticky-note exercises. Feel free to edit one or more notes as you wish.
+    If you aren't familiar with Whiteboard, try selecting a specific note, and then in the menu bar that appears above it, select the **Edit text** (pencil) icon or any of the other options. Selecting the **ellipsis** icon at the end of the menu bar displays a menu of more options, such as deleting the note. The idea behind Microsoft Whiteboard is to mimic real-world sticky-note exercises. Feel free to edit one or more notes as you wish.
 
 9. At this point, you should be finished with all the edits that you want done to the notes. You now want Copilot to organize the notes by category. When you categorize the notes, Copilot determines the names of the categories and automatically organizes the notes accordingly.
 

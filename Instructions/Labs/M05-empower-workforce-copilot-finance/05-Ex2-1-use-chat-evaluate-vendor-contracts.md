@@ -34,7 +34,7 @@ Perform the following steps to complete this task:
 
 2. In your web browser, sign in to the **Microsoft Copilot** home page [Microsoft Copilot](https://copilot.cloud.microsoft/) at `https://copilot.cloud.microsoft/` if necessary.  
 
-3. Turn on the **Work IQ** option, which is used for searching and analyzing internal organizational content (OneDrive, SharePoint, Teams, Outlook). In the prompt field, attach each of the vendor contracts that you downloaded in step 1.
+3. Turn on the **Work IQ** option, which is used for searching and analyzing internal organizational content (OneDrive, SharePoint, Teams, and Outlook). In the prompt field, attach each of the vendor contracts that you downloaded in step 1.
 
 4. Ask Copilot to compare the two contracts by submitting the following prompt:
 

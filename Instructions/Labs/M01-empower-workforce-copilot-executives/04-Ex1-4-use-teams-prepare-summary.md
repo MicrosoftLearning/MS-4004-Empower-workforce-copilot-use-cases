@@ -15,9 +15,9 @@ In this task, you use Copilot in Teams to generate a polished, ready-to-share su
 
 Perform the following steps to complete this task:
 
-1. In **Teams for the web**, open **Copilot Chat**.
+1. In **Teams for the web**, select **Copilot** in the navigation pane, and then select **Home**.
 
-2. Refer to the insights you gathered in **Task 3**. In the Copilot Chat prompt field, ask Copilot to create a concise executive summary of the key findings, risks, and next steps for {topic 1} and {topic 2} that you can share in a leadership meeting (replace placeholders with your project names).
+2. Refer to the insights you gathered in **Task 3**. Ask Copilot to create a concise executive summary of the key findings, risks, and next steps for {topic 1} and {topic 2} that you can share in a leadership meeting (replace placeholders with your project names).
 
 3. Review Copilot's response. Did it structure the summary into clear sections, such as Overview, Highlights, Risks, and Recommendations? If not, then ask it to do so.
 

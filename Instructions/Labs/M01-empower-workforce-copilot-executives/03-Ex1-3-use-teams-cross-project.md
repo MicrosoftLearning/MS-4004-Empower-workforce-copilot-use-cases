@@ -19,7 +19,7 @@ In this task, you plan to use Copilot Chat in Teams to synthesize and compare co
 
 Perform the following steps to complete this task:
 
-1. In **Teams for the web**, open **Copilot Chat** in Teams, just like you did in Task 1.
+1. In **Teams for the web**, select **Copilot** in the navigation pane, and then select **Home**, just like you did in Task 1.
 
 2. Identify two topics that are included in your Teams chat. In the Copilot Chat prompt field, ask Copilot to compare the progress, risks, and key decisions for {topic 1 of your choice} and {topic 2 of your choice} over the past 30 days. Also ask Copilot to summarize the major milestones and updates for each project, key decisions that were made, outstanding risks or blockers, and any trends, recurring issues, or dependencies between the projects.
 

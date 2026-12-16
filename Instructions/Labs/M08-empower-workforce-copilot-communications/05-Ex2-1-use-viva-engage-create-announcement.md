@@ -38,8 +38,8 @@ Perform the following steps to complete this task:
    As the Communications Manager at Trey Research, I've been tasked with creating a company-wide launch announcement for an employee community post. Trey Research is introducing TR-Pulse, a new quarterly communication experience focused on transparency, leadership connection, and employee engagement. I plan to publish the announcement in Viva Engage to encourage conversation and visibility across distributed teams. Please draft this announcement for me.**
     
    It should be a clear, engaging Viva Engage post that explains the purpose of TR-Pulse and why it matters now. It should:
-   - Describe what employees can expect in each quarterly cycle (for example, town hall, recognition stories, metrics highlights)
-   - Provide simple steps on how employees can participate (join the community, attend, submit questions, share stories)
+   - Describe what employees can expect in each quarterly cycle (for example, town hall, recognition stories, and metrics highlights)
+   - Provide simple steps on how employees can participate (join the community, attend, submit questions, and share stories)
    - Invite early engagement through reactions and comments, and encourage employees to tag colleagues or leadership
     
    The announcement should include the following expectations and constraints:
@@ -51,7 +51,7 @@ Perform the following steps to complete this task:
     
    We plan to kick off this program with our first TR-Pulse town hall, where company leaders address your questions and share progress updates.
 
-9. Review the generated announcement. In Viva Engage, Copilot is strongest before and during composition (drafting, rewriting, tone/length coaching, conversation starters, and so on) and around the post (suggesting where/what to post, summarizing context, prompting engagement).
+9. Review the generated announcement. In Viva Engage, Copilot is strongest before and during composition (drafting, rewriting, tone/length coaching, conversation starters, and so on) and around the post (suggesting where/what to post, summarizing context, and prompting engagement).
 
    After you publish an announcement, Copilot can't directly edit the live post that's in place. Instead, you must make changes by manually editing the post yourself. Copilot can still help by suggesting improved wording or generating assets that you can then copy and paste or insert into the post. In the next steps, you edit the announcement before posting it.
 

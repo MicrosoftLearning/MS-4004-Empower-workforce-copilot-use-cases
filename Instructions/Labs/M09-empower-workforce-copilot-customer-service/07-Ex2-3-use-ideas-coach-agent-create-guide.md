@@ -25,7 +25,7 @@ You then plan to save and refine the output into a reusable Word document (or an
 
 Perform the following steps to complete this task:
 
-1. Open **Microsoft Copilot** and in the navigation pane, select **Agents**. In the **Agent Store**, under the **Your agents** section, select **See more**. In the expanded list of **Your agents**, select **Idea Coach**.
+1. Open **Microsoft Copilot** and in the navigation pane, select **Agents** > **More agents & plugins**. In **Plugins**, under the **Added** section, select **Manage all**. In the expanded list of **Added**, select **Idea Coach**.
 
 2. In the **Idea Coach** agent, let it know that you're the Customer Service Manager at Tailwind Traders, a specialty outdoor-equipment manufacturer with a large B2B dealer network. Ask it to create a dealer-facing troubleshooting guide for the company's product lines. The language should be concise and professional for B2B readers. The guide should include:
 

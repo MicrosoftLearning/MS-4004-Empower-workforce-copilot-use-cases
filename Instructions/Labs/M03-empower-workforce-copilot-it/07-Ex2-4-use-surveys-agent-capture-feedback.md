@@ -1,7 +1,7 @@
 ---
 lab:
   title: 'Exercise 2, Task 4: Use Copilot in Forms to create a feedback survey'
-  description: You want to use Copilot in Forms to brainstorm and design this survey layout—including question types, structure, and branching logic. Your goal is to design an eight question survey (five scaled and three open-text) to capture meaningful feedback about users’ experience with the new features. Once you design the survey layout, you plan to copy and paste it into Microsoft Forms with the help of Copilot in Forms.
+  description: You want to use Copilot in Forms to brainstorm and design this survey layout—including question types, structure, and branching logic. Your goal is to design an eight question survey (five scaled and three open-text) to capture meaningful feedback about users’ experience with the selected features. Once you design the survey layout, you plan to copy and paste it into Microsoft Forms with the help of Copilot in Forms.
   duration: 20 minutes
   level: 200
   islab: true
@@ -14,19 +14,19 @@ lab:
 
 # Exercise 2, Task 4: Use Copilot in Forms to create a feedback survey
 ---
-One month after the feature rollout, VanArsdel's CIO wants to know how employees are responding. Are they trying the new features? Are they running into problems? To gather this data, IT plans to distribute a short internal survey to measure adoption and satisfaction.
+One month after the feature rollout, VanArsdel's CIO wants to know how employees are responding. Are they trying the selected features? Are they running into problems? To gather this data, IT plans to distribute a short internal survey to measure adoption and satisfaction.
 
-You want to use Copilot in Forms to brainstorm and design this survey layout—including question types, structure, and branching logic. Your goal is to design an eight question survey (five scaled and three open-text) to capture meaningful feedback about users' experience with the new features. Once you design the survey layout, you plan to copy and paste it into Microsoft Forms with the help of Copilot in Forms.
+You want to use Copilot in Forms to brainstorm and design this survey layout—including question types, structure, and branching logic. Your goal is to design an eight question survey (five scaled and three open-text) to capture meaningful feedback about users' experience with the selected features. Once you design the survey layout, you plan to copy and paste it into Microsoft Forms with the help of Copilot in Forms.
 
 Perform the following steps to complete this task:
 
 1. In the **Microsoft Copilot** home page, select **Agents** or **More agents**, then browse through the list of prebuilt agents and select the **Surveys** agent.
 
-2. Select **Open**. In the message that indicates the Surveys agent capabilities are now built into Forms, select **Let's go** to continue to Microsoft Forms.
+2. Select **Open**. In the message that indicates the Surveys agent capabilities are built into Forms, select **Let's go** to continue to Microsoft Forms.
 
 3. Skip any welcome messages if they appear.
 
-4. Select **New Form**. On the **Draft with Copilot** prompt box, ask Copilot to create a new survey that captures feedback on VanArsdel's employee experience with the new Microsoft 365 features (attach the document containing the features from Task 1). The survey should include the following features:
+4. Select **New Form**. On the **Draft with Copilot** prompt box, ask Copilot to create a new survey that captures feedback on VanArsdel's employee experience with the selected Microsoft 365 features (attach the document containing the features from Task 1). The survey should include the following features:
     - A one-sentence introduction
     - Eight questions: five of which should be quantitative (Likert scales, multiple choice) and three open-text questions
     - Branching rules: If the employee answers "No" to any of the adoption questions, then ask a follow-up, open-text question in which they must explain why they didn't adopt the feature.
@@ -37,4 +37,4 @@ Perform the following steps to complete this task:
 
 7. Once Copilot keeps the draft that you selected, it might indicate that it has other suggestions for your form. View those suggestions. For each suggestion, you can view how it affects your form. For example, select the suggestion to modernize the form theme, and then select a theme. Note the change to the form. You can then either discard or keep the change.
 
-8. After completing all the steps, you should have a finalized survey that captures feedback on VanArsdel's employee experience with the new Microsoft 365 features.
+8. After completing all the steps, you should have a finalized survey that captures feedback on VanArsdel's employee experience with the selected Microsoft 365 features.

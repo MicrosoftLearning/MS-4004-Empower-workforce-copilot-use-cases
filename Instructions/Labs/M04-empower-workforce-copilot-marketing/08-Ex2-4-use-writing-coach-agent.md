@@ -17,7 +17,7 @@ You plan to use Microsoft Copilot's Writing Coach agent to draft this promotiona
 
 Perform the following steps to complete this task:
 
-1. Open **Microsoft Copilot** and in the navigation pane, select **Agents**. In the **Agent Store**, under the **Your agents** section, select **See more**. In the expanded list of **Your agents**, select **Writing Coach**.
+1. Open **Microsoft Copilot** and in the navigation pane, select **Agents** > **More agents & plugins**. In **Plugins**, under the **Added** section, select **Manage all**. In the expanded list of **Added**, select **Writing Coach**.
 
 2. In the **Writing Coach** agent, attach the **Mystic Spice Premium Chai Tea campaign concepts** file that you created in the prior task and stored in your OneDrive. Ask the Writing Coach agent to draft a short promotional message for a social media post or an online banner ad. The message should be based in part on the concepts outlined in the attached document.
 

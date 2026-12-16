@@ -76,7 +76,7 @@ Perform the following steps to complete this task:
     - If a metric is unavailable, say "not published," explain why if known (for example, validation cycle), and provide the expected refresh cadence.
     - If a policy question exceeds the agent's scope, don't speculate; instead, escalate to the listed owner or policy mailbox.
     - When to escalate: Policy interpretation, non‑public data, unresolved access issues, missing source content, or compliance/legal queries.
-    - How to escalate: Provide the official channel (for example, TR‑Pulse Support Form or Communications Operations mailbox) and list required details: summary of the question, team/org, relevant links/screenshots, urgency/time dependency, accessibility needs.
+    - How to escalate: Provide the official channel (for example, TR‑Pulse Support Form or Communications Operations mailbox) and list required details: summary of the question, team/org, relevant links/screenshots, urgency/time dependency, and accessibility needs.
     - Set expectations: Typical response time window; note that complex items may require cross‑functional review.
     ```
 
@@ -113,10 +113,10 @@ Perform the following steps to complete this task:
         - **Message:** How do I nominate a teammate for the TR‑Pulse recognition spotlight, what criteria are used, and when are honorees announced?  
                 
     - **Title:** Highlights and updates
-        - **Message:** Where can I see the latest TR‑Pulse progress updates and metrics highlights for my org or project, and how often is this information refreshed?  
+        - **Message:** Where can I see TR‑Pulse progress updates and metrics highlights for my org or project, and how often is this information refreshed?
                 
     - **Title:** TR-Pulse Accessibility
-        - **Message:** What accessibility options are available for TR‑Pulse content (live captions, translations, screen‑reader friendly docs, time‑zone friendly formats), and how can I request other accommodations?  
+        - **Message:** What accessibility options are available for TR‑Pulse content (live captions, translations, screen‑reader friendly docs, and time‑zone friendly formats), and how can I request other accommodations?  
                 
     - **Title:** Data privacy and compliance
         - **Message:** How does TR‑Pulse use employee survey feedback and submitted questions, who can access this data, and how is privacy maintained in line with company policy and compliance requirements?  
